@@ -1,0 +1,16 @@
+{
+  "name": "VC247",
+  "description": "VC247 2.4.0 by aizen \u2014 socket.voiceStateUpdate (real client path). Guild optional. J2C.",
+  "authors": [
+    {
+      "name": "sy",
+      "id": "0"
+    }
+  ],
+  "main": "index.js",
+  "vendetta": {
+    "icon": "ic_voice_24px"
+  },
+  "version": "2.4.0",
+  "hash": "e66f7b97fc5ebaf5232462ff9d15293ff46f23eaedf38f34512c0d70136ba689"
+}
